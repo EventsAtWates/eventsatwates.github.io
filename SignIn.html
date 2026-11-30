@@ -76,10 +76,11 @@ class Component extends DCLogic {
   }
   renderVals() {
     var self = this;
-    // Prototype only: two demo accounts. A live portal would use Wates single sign-on.
+    // Prototype only: three demo accounts (ambassador, colleague, admin). A live portal would use Wates single sign-on.
     var ACCOUNTS = {
       'rico.cacciatore@wates.co.uk': 'AmbassadorHome.html',
-      'antony.wadey@wates.co.uk': 'Dashboard.html'
+      'antony.wadey@wates.co.uk': 'Dashboard.html',
+      'admin@wates.co.uk': 'Organiser.html'
     };
     var DEMO_PASSWORD = 'Wates123!';
     var email = (this.state.email || '').trim().toLowerCase();
